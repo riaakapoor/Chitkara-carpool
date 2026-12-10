@@ -227,7 +227,7 @@ npm run dev
 
 Vite displays the local frontend URL in the terminal. Usually:
 
-`http://localhost:5181`
+http://localhost:5183/
 
 Keep both frontend and backend servers running while testing the application.
 
