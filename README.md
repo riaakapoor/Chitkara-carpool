@@ -199,7 +199,7 @@ npm run dev
 
 Open the local URL displayed by Vite, usually:
 
-http://localhost:5181
+`http://localhost:5181`
 
 Keep both backend and frontend terminals running while using the application.
 
